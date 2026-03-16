@@ -11,7 +11,7 @@
 
 # 💫About Me :
 - 🔭 I'm currently studying in University of Information Technology. My major is Computer Science.
-- 💻 My career path is to grow from a Computer Vision/AI Engineer into leadership roles such as Team Lead and Project Manager, where **I can combine technical expertise with management skills.**
+- 💻 My career path is to grow from a DevOps or Cloud Engineer into an motivational Team Lead or Tech Lead. My hobby is to connect and network with people.*
   
 
 ## 🌐Socials
