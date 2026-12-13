@@ -1,49 +1,44 @@
 <p align="center">
-  <img src="./Hello.png" width="200" alt="Hello, I’m Thinh" />
-</p>
-
-<h1 align="center">Võ Phước Thịnh</h1>
-
-<p align="center">
-  Computer Science student at the University of Information Technology (UIT)<br />
-  IT Project Management · Product Ownership · Business Analysis · IT Support
+  <img src="./assets/profile-banner.svg" alt="Võ Phước Thịnh · Computer Science at UIT" width="1200" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/v%C3%B5-ph%C6%B0%E1%BB%9Bc-th%E1%BB%8Bnh-7b679a382">LinkedIn</a> ·
-  <a href="https://github.com/vphuocthinh2006?tab=repositories">GitHub repositories</a>
+  <strong>IT Project Management · Product Ownership · Business Analysis · IT Support</strong>
 </p>
 
-## 👋 About
+<p align="center">
+  <a href="https://www.linkedin.com/in/v%C3%B5-ph%C6%B0%E1%BB%9Bc-th%E1%BB%8Bnh-7b679a382"><img src="https://img.shields.io/badge/LinkedIn-176B70?style=for-the-badge" alt="Connect with Thinh on LinkedIn" /></a>
+  <a href="https://github.com/vphuocthinh2006?tab=repositories"><img src="https://img.shields.io/badge/Repositories-253650?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Browse Thinh’s GitHub repositories" /></a>
+</p>
 
-- I’m looking for internships in **IT project coordination, product ownership, business analysis, or IT support**.
-- I’m interested in clarifying requirements, prioritizing work, and following a feature from its first discussion through testing and release.
-- I enjoy working through technical problems with users and teammates.
+## About
 
-## 🎓 Certifications
+I study Computer Science at the **University of Information Technology (UIT)**. I’m looking for internships in **IT project coordination, product ownership, business analysis, or IT support**. I’m drawn to work where I can turn a user need into clear requirements, follow it through testing and release, and help people use what the team ships.
 
-- [AWS Certified AI Practitioner (AIF)](https://aws.amazon.com/certification/certified-ai-practitioner/)
-- [AWS Certified Cloud Practitioner (CLF)](https://aws.amazon.com/certification/certified-cloud-practitioner/)
-- **English proficiency** · IELTS 6.5
+## Selected work
 
-## 🗂 Projects
+### [AstraLingo](https://github.com/X181125/AstraLingo_App) · English-learning app
 
-### Product workflows
+I contributed to two workflows on a student team project.
 
-- **[AstraLingo](https://github.com/X181125/AstraLingo_App)** · English-learning app built with a student team
-  - [Four-skill placement](https://github.com/X181125/AstraLingo_App/pull/10) · Contributed to the flow that gives learners a starting level and a study path based on their assessment results.
-  - [Teacher grading](https://github.com/X181125/AstraLingo_App/pull/9) · Worked on how teachers review speaking and writing submissions and publish feedback.
+- **Learner placement.** Assessment results across four skills help learners find a starting level and study path. [Placement PR](https://github.com/X181125/AstraLingo_App/pull/10)
+- **Teacher grading.** Teachers can review speaking and writing submissions and publish feedback to learners. [Grading portal PR](https://github.com/X181125/AstraLingo_App/pull/9)
 
-### Technical delivery
+### [VirFriendo](https://github.com/vphuocthinh2006/VirFriendo) · Chatbot platform
 
-- **[VirFriendo](https://github.com/vphuocthinh2006/VirFriendo)** · Chatbot platform
-  - [Container publishing](https://github.com/vphuocthinh2006/VirFriendo/pull/1) · Added a GitHub Actions workflow so the team could build and publish application images consistently.
+I added GitHub Actions workflows that gave the team a repeatable way to publish application images to Amazon ECR, with optional publishing to GitHub Container Registry. [Publishing PR](https://github.com/vphuocthinh2006/VirFriendo/pull/1)
 
-## 🛠 Technical foundations
+## Certifications & English
 
-![Linux](https://img.shields.io/badge/Linux-334155?logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2563EB?logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-334155?logo=git&logoColor=white)
+[![AWS Certified AI Practitioner (AIF)](https://img.shields.io/badge/AIF-AI_Practitioner-176B70?style=flat-square&labelColor=253650)](https://aws.amazon.com/certification/certified-ai-practitioner/)
+[![AWS Certified Cloud Practitioner (CLF)](https://img.shields.io/badge/CLF-Cloud_Practitioner-176B70?style=flat-square&labelColor=253650)](https://aws.amazon.com/certification/certified-cloud-practitioner/)
+![IELTS 6.5](https://img.shields.io/badge/IELTS-6.5-7C4C20?style=flat-square&labelColor=253650)
 
-I use these tools in team projects and have foundational knowledge of AWS and AI.
+## Technical foundations
+
+![Git](https://img.shields.io/badge/Git-253650?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-253650?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-253650?style=flat-square&logo=docker&logoColor=white)
+
+I use these tools on team projects and have foundational knowledge of AWS and AI.
 
 <details>
 <summary>GitHub activity</summary>
