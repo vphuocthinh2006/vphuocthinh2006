@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="title description">
+  <title id="title">Võ Phước Thịnh</title>
+  <desc id="description">An indigo and teal portfolio banner with a workflow connecting requirements, delivery, and support.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101b30"/>
+      <stop offset="1" stop-color="#0e2c36"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#4c737e" stroke-opacity=".32"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1198" height="282" rx="23"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="284" fill="url(#background)"/>
+    <path d="M687 0H1200V284H623Z" fill="#0c232e" opacity=".8"/>
+    <path d="M687 0H1200V284H623Z" fill="url(#grid)"/>
+    <path d="M687 0L623 284" stroke="#466b77" stroke-opacity=".65"/>
+    <g font-family="'Segoe UI', 'DejaVu Sans', sans-serif">
+      <rect x="66" y="54" width="6" height="24" rx="3" fill="#f4c78a"/>
+      <text x="88" y="73" fill="#b2d1d8" font-size="20" font-weight="600" letter-spacing="3">UIT · COMPUTER SCIENCE</text>
+      <text x="63" y="157" fill="#f2f7f8" font-size="68" font-weight="700" letter-spacing="-2">Võ Phước Thịnh</text>
+      <path d="M66 184H124" stroke="#83dcc4" stroke-width="3" stroke-linecap="round"/>
+      <text x="65" y="225" fill="#b2d1d8" font-size="25">@vphuocthinh2006</text>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <path d="M920 78H945Q961 78 961 94V117Q961 130 974 130H985" stroke="#83dcc4"/>
+      <path d="M978 123L985 130L978 137" stroke="#83dcc4"/>
+      <path d="M1067 160V188Q1067 213 1042 213H901" stroke="#f4c78a"/>
+      <path d="M908 206L901 213L908 220" stroke="#f4c78a"/>
+    </g>
+    <g font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="23" font-weight="600" fill="#e8f4f4">
+      <rect x="722" y="48" width="198" height="60" rx="13" fill="#133948" stroke="#4e877f"/>
+      <circle cx="746" cy="78" r="5" fill="#83dcc4"/>
+      <text x="762" y="86">Requirements</text>
+      <rect x="985" y="100" width="164" height="60" rx="13" fill="#133948" stroke="#4e877f"/>
+      <circle cx="1009" cy="130" r="5" fill="#83dcc4"/>
+      <text x="1025" y="138">Delivery</text>
+      <rect x="744" y="183" width="157" height="60" rx="13" fill="#1d323b" stroke="#9e845f"/>
+      <circle cx="768" cy="213" r="5" fill="#f4c78a"/>
+      <text x="784" y="221">Support</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="282" rx="23" fill="none" stroke="#466b77" stroke-width="2"/>
+</svg>
