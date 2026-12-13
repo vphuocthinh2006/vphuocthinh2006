@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131044">
+  <title>Võ Phước Thịnh · Portfolio</title>
+  <meta name="description" content="Computer Science at UIT. Explore Thịnh’s projects, AWS certifications and interests in IT project management, product ownership, business analysis and support.">
+  <meta property="og:image" content="https://vphuocthinh2006.github.io/vphuocthinh2006/saigon.png">
+  <link rel="icon" href="cat.svg">
+  <link rel="preload" href="saigon.png" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="meteor"></div>
+    <div class="meteor late"></div>
+    <div id="stars"></div>
+  </div>
+  <header>
+    <a class="brand" href="./"><img src="cat.svg" width="62" height="42" alt="">Thịnh</a>
+    <nav aria-label="Portfolio">
+      <a href="#work" data-key="work">Work</a>
+      <a href="#about" data-key="about">About</a>
+      <a href="#credentials" data-key="credentials">Credentials</a>
+    </nav>
+    <div class="controls">
+      <button id="en" lang="en" aria-pressed="true">EN</button>
+      <span aria-hidden="true">/</span>
+      <button id="vi" lang="vi" aria-pressed="false">VI</button>
+      <button id="motion" aria-label="Pause animation"><span></span></button>
+    </div>
+  </header>
+  <main>
+    <h1>Võ Phước Thịnh</h1>
+    <h2 data-key="study">Computer Science at UIT</h2>
+    <p><span data-key="focus">Project management · Product ownership</span><br><span data-key="support">Business analysis · IT support</span></p>
+    <div class="actions">
+      <a class="primary" href="#work"><span data-key="explore">Explore work</span> ↗</a>
+      <a class="secondary" href="https://www.linkedin.com/in/v%C3%B5-ph%C6%B0%E1%BB%9Bc-th%E1%BB%8Bnh-7b679a382" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </main>
+  <button id="cat" aria-label="Meet the rooftop cat" aria-expanded="false"></button>
+  <output id="speech" hidden></output>
+  <footer>
+    <div class="location">
+      <div><span class="clock"></span><time id="time"></time></div>
+      <div><span class="pin"></span><span data-key="city">Ho Chi Minh City</span></div>
+    </div>
+    <a href="https://github.com/vphuocthinh2006" target="_blank" rel="noopener">
+      <img src="cat.svg" width="32" height="22" alt=""><span class="username">github.com/vphuocthinh2006</span><span class="short">GitHub</span> ↗
+    </a>
+  </footer>
+  <dialog aria-labelledby="panel-title">
+    <div class="panel-head">
+      <h2 id="panel-title"></h2>
+      <button id="close" aria-label="Close">×</button>
+    </div>
+    <div id="content"></div>
+    <div class="panel-nav"><a id="next"></a></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,224 @@
+@font-face {
+  font-family: Vietnam;
+  src: url(fonts/body.ttf);
+  font-display: swap;
+}
+@font-face {
+  font-family: Vietnam;
+  src: url(fonts/bold.ttf);
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: Pixel;
+  src: url(fonts/pixel.ttf);
+  font-weight: 400 700;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --ink: #100c39;
+  --cream: #fff2cf;
+  --gold: #ffe085;
+  --pixel: Pixel, Vietnam, sans-serif;
+  --corners: polygon(0 10px,5px 10px,5px 5px,10px 5px,10px 0,calc(100% - 10px) 0,calc(100% - 10px) 5px,calc(100% - 5px) 5px,calc(100% - 5px) 10px,100% 10px,100% calc(100% - 10px),calc(100% - 5px) calc(100% - 10px),calc(100% - 5px) calc(100% - 5px),calc(100% - 10px) calc(100% - 5px),calc(100% - 10px) 100%,10px 100%,10px calc(100% - 5px),5px calc(100% - 5px),5px calc(100% - 10px),0 calc(100% - 10px));
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  isolation:isolate;
+  background:var(--ink);
+  color:var(--cream);
+  font:600 clamp(18px,1.55vw,26px)/1.35 var(--pixel);
+  min-height:100svh;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+}
+.sky {
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(180deg,#100d40 6%,transparent 22%,transparent 75%,#0c092ed9 100%),url(saigon.png) center bottom/100% 94% no-repeat;
+  overflow:hidden;
+}
+#stars i {
+  position:absolute;
+  width:3px;
+  height:3px;
+  background:#fff;
+  box-shadow:0 0 8px 2px #afc2ff;
+  animation:twinkle 3s ease-in-out infinite alternate;
+}
+#stars i:nth-child(4n)::before,#stars i:nth-child(4n)::after {
+  content:"";
+  position:absolute;
+  inset:-4px 1px;
+  background:white;
+}
+#stars i:nth-child(4n)::after {transform:rotate(90deg)}
+.meteor {
+  position:absolute;
+  left:64%;
+  top:4%;
+  width:138px;
+  height:2px;
+  transform:rotate(-28deg);
+  opacity:0;
+  background:linear-gradient(90deg,#fff,#ffb3cf,transparent);
+  animation:shoot 10s linear infinite;
+}
+.late {left:34%;animation-delay:4s}
+@keyframes shoot {
+  0% {opacity:0}
+  2% {opacity:1}
+  8%,100% {opacity:0;transform:translate(-33vw,17vw) rotate(-28deg)}
+}
+@keyframes twinkle {from {opacity:.04} to {opacity:1}}
+.paused .sky * {animation-play-state:paused!important}
+header,nav,.brand,.controls,.actions,footer,footer a,.location>div,.panel-head {
+  display:flex;
+  align-items:center;
+}
+header,footer {justify-content:space-between;padding:2.4vh 5vw;color:#fffcf2;text-shadow:2px 2px 2px var(--ink)}
+header {gap:2.75vw}
+.brand {gap:.6em;font-size:1.32em;font-weight:700;margin-right:auto}
+nav {gap:3vw}
+.controls {gap:8px;border-left:1px solid #fff9;padding-left:2.5vw}
+a,button {color:inherit;text-decoration:none;cursor:pointer}
+button {border:0;background:none;padding:0;font:inherit;text-shadow:inherit}
+header a,header button,footer a {padding-block:6px}
+a:hover,button:hover,.controls [aria-pressed="true"] {color:var(--gold)}
+:focus-visible {outline:3px solid var(--gold);outline-offset:5px}
+.controls [aria-pressed="true"] {text-decoration:underline;text-underline-offset:6px}
+#motion {width:38px;margin-left:1.2vw;display:grid;place-items:center;min-height:42px}
+#motion span {width:15px;height:19px;border-inline:5px solid}
+.paused #motion span {width:0;height:0;border:10px solid transparent;border-right:0;border-left:15px solid currentColor}
+main {
+  margin:clamp(24px,6vh,110px) 7vw 70px;
+  text-shadow:2px 3px 1px #130c3d;
+  pointer-events:none;
+}
+h1,h2,p {margin:0}
+h1 {
+  font:800 clamp(54px,6.45vw,140px)/1.16 Vietnam,sans-serif;
+  letter-spacing:-.053em;
+  text-shadow:4px 5px #1a0937,8px 10px #10052b;
+}
+main h2 {font:700 clamp(26px,2.75vw,53px)/1.15 var(--pixel);margin:.38em 0 .48em}
+main p {font-size:clamp(19px,1.78vw,35px);font-weight:500}
+.actions {gap:1.15em;margin-top:1.5em}
+.actions a {
+  pointer-events:auto;
+  clip-path:var(--corners);
+  padding:.55em 1.2em;
+  font-size:1.14em;
+  font-weight:700;
+  transition:transform .15s;
+  position:relative;
+  background:var(--gold);
+  color:var(--ink);
+  text-shadow:none;
+}
+.actions a:hover,.actions a:focus-visible {transform:translateY(-4px);background:white}
+.actions a.secondary {background:var(--cream);color:var(--cream)}
+.secondary::before {content:"";position:absolute;inset:2px;background:#1e184c;clip-path:var(--corners);z-index:-1}
+.secondary:hover::before,.secondary:focus-visible::before {background:#43357d}
+footer {margin-top:auto;padding-bottom:1.6vh;font-size:.89em}
+footer a,.location>div {gap:.5em}
+.username {display:none}
+.clock {height:17px;width:17px;border:2px solid;border-radius:50%;position:relative}
+.clock::before {content:"";position:absolute;left:5px;top:2px;border-left:2px solid;border-bottom:2px solid;width:4px;height:4px}
+.pin {width:14px;height:14px;border:4px solid;border-radius:50% 50% 50% 0;transform:rotate(-45deg);margin:0 2px}
+#cat {position:absolute;bottom:4%;right:16%;width:10%;height:33%}
+#cat:hover {filter:drop-shadow(0 0 5px #fff)}
+#cat:hover::before,#cat:focus-visible::before {content:"♥";color:#ffd889;position:absolute;top:-12%;left:50%;font-size:27px}
+#speech {position:absolute;bottom:39%;right:12%;background:var(--cream);color:var(--ink);padding:12px 17px;clip-path:var(--corners);max-width:280px;font:800 15px/1.4 Vietnam,sans-serif}
+dialog {
+  width:min(540px,94vw);
+  max-height:90svh;
+  margin:auto 5vw auto auto;
+  border:2px solid #d1c4ff;
+  background:#151241;
+  color:inherit;
+  padding:0;
+  box-shadow:7px 7px #090524;
+  overscroll-behavior:contain;
+}
+dialog[open] {animation:enter .23s ease-out}
+@keyframes enter {from {opacity:0;transform:translateX(25px)}}
+dialog::backdrop {background:#09051e9c;backdrop-filter:blur(3px)}
+.panel-head,.panel-nav {background:#241e56;padding:14px 26px;justify-content:space-between;color:var(--gold)}
+.panel-head {position:sticky;top:0;z-index:1}
+.panel-head h2 {font-size:30px}
+#close {font:32px/1 Vietnam,sans-serif;width:44px;min-height:44px}
+#content {padding:0 26px 24px;font:400 16px/1.65 Vietnam,sans-serif;color:#f8f2ff}
+#content h3 {color:#ffdf8e;margin:1.2em 0 .25em;font-size:20px}
+#content strong {font-weight:800}
+#content p {margin:16px 0 0}
+#content a {display:inline-block;color:#92e5f2;text-decoration:underline;text-underline-offset:4px;margin-top:12px}
+#content a:hover {color:#fff}
+#content article+article {border-top:1px solid #514780;margin-top:23px}
+#content img {display:block;margin:22px auto 8px;image-rendering:pixelated}
+.panel-nav {font-size:21px}
+:lang(vi) {--pixel:Vietnam,sans-serif}
+html[lang="vi"] body {font-size:clamp(15px,1.32vw,22px)}
+html[lang="vi"] main p {font-size:clamp(15px,1.42vw,27px)}
+@media (max-aspect-ratio: 6/5) {
+  .sky {
+    background:linear-gradient(180deg,#110d40 0%,#110d40 31%,transparent 65%,transparent 82%,#0c092ee6 100%),url(saigon.png) 86% bottom/auto 69% no-repeat;
+  }
+  #cat {height:23%;right:14%;width:20%;bottom:3%}
+  #speech {bottom:28%}
+  main {margin-top:7vh}
+  h1 {font-size:8vw}
+  main h2 {font-size:4.3vw}
+  main p {font-size:3vw}
+}
+@media(max-width:760px) {
+  header {flex-wrap:wrap;gap:10px;padding:14px 6vw 0}
+  .brand img {width:45px}
+  nav {order:3;width:100%;justify-content:space-between;gap:6px}
+  .controls {border:0;padding:0}
+  main {margin:clamp(20px,5vh,49px) 6vw 25px}
+  h1 {font-size:10.25vw;text-shadow:3px 4px #09052c}
+  main h2 {font-size:6vw}
+  main p {font-size:clamp(14px,3.95vw,22px)}
+  .actions {font-size:clamp(14px,3.9vw,19px);gap:12px;margin-top:1.25em}
+  .actions a {padding:11px 14px}
+
+
+  footer {font-size:15px;padding-inline:6vw}
+  dialog {margin:auto;max-height:88svh}
+  #content {padding:0 20px 20px;font-size:15px}
+  .panel-head,.panel-nav {padding:10px 20px}
+  .sky {background-size:100% 100%,auto 60%;background-position:center,84% bottom;background-image:linear-gradient(to bottom,#110d40 40%,transparent 66%,transparent 85%,#0c092ef5 100%),url(saigon.png)}
+  #cat {height:19%;right:14%;bottom:5%;width:24%}
+  #speech {bottom:min(23%,46vw);max-width:70%}
+}
+@media (max-width:760px) and (min-aspect-ratio: 1/1) {
+  body {min-height:650px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .actions a {transition:none}
+  dialog[open] {animation:none}
+}
+
+@media (max-width:1100px) {
+
+  footer a img {display:none}
+}
+@media (max-width:760px) {
+  footer {padding-bottom:8px}
+  footer a {align-self:flex-end}
+
+}
+@media (max-width:360px), (max-height:700px) and (max-width:760px) {
+  main {margin-top:16px}
+  main p {font-size:3.84vw}
+  html[lang="vi"] main p {font-size:4vw}
+  .actions a {padding-inline:10px}
+}
+@media (min-aspect-ratio: 2/1) and (min-width:761px) {
+  body {min-height:48vw}
+}
