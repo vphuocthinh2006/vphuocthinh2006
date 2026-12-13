@@ -24,7 +24,7 @@
 
 - [AWS Certified AI Practitioner (AIF)](https://aws.amazon.com/certification/certified-ai-practitioner/)
 - [AWS Certified Cloud Practitioner (CLF)](https://aws.amazon.com/certification/certified-cloud-practitioner/)
-- **English proficiency** · IELTS 7.0
+- **English proficiency** · IELTS 6.5
 
 ## 🗂 Projects
 
