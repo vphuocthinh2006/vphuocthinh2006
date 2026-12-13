@@ -15,15 +15,6 @@
 
 I study Computer Science at the **University of Information Technology (UIT)**. I’m looking for internships in **IT project coordination, product ownership, business analysis, or IT support**. I’m drawn to work where I can turn a user need into clear requirements, follow it through testing and release, and help people use what the team ships.
 
-## Selected work
-
-### [AstraLingo](https://github.com/X181125/AstraLingo_App) · English-learning app
-
-I contributed to two workflows on a student team project.
-
-- **Learner placement.** Assessment results across four skills help learners find a starting level and study path. [Placement PR](https://github.com/X181125/AstraLingo_App/pull/10)
-- **Teacher grading.** Teachers can review speaking and writing submissions and publish feedback to learners. [Grading portal PR](https://github.com/X181125/AstraLingo_App/pull/9)
-
 ### [VirFriendo](https://github.com/vphuocthinh2006/VirFriendo) · Chatbot platform
 
 I added GitHub Actions workflows that gave the team a repeatable way to publish application images to Amazon ECR, with optional publishing to GitHub Container Registry. [Publishing PR](https://github.com/vphuocthinh2006/VirFriendo/pull/1)
