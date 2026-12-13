@@ -31,8 +31,19 @@ I added GitHub Actions workflows that gave the team a repeatable way to publish 
 
 I use these tools on team projects and have foundational knowledge of AWS and AI.
 
+## Contribution bonsai
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bonsai/bonsai.svg" />
+    <img src="./assets/bonsai/bonsai-growth.gif" width="240" alt="A pixel-art bonsai growing from seed, shaped by Thinh’s GitHub contributions" />
+  </picture>
+</p>
+
+This tree grows from my GitHub activity and refreshes weekly. [Git Bonsai](https://github.com/egorthinks/git-bonsai)
+
 <details>
-<summary>GitHub activity</summary>
+<summary>Contribution streak</summary>
 
 ![GitHub contribution streak for vphuocthinh2006](https://streak-stats.demolab.com/?user=vphuocthinh2006&hide_border=true)
 
