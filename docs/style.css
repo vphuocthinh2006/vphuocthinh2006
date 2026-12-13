@@ -159,7 +159,33 @@ dialog::backdrop {background:#09051e9c;backdrop-filter:blur(3px)}
 #content a {display:inline-block;color:#92e5f2;text-decoration:underline;text-underline-offset:4px;margin-top:12px}
 #content a:hover {color:#fff}
 #content article+article {border-top:1px solid #514780;margin-top:23px}
-#content img {display:block;margin:22px auto 8px;image-rendering:pixelated}
+#content:has(.skill) {padding-block:8px 12px}
+.skill + .skill {border-top:1px solid #464170}
+.planning {--icon:url(icons/planning.svg);--accent:#ffe085}
+.analysis {--icon:url(icons/analysis.svg);--accent:#ffa6c7}
+.support {--icon:url(icons/support.svg);--accent:#94f2ef}
+.code {--icon:url(icons/code.svg);--accent:#d2baff}
+.skill summary {
+  cursor:pointer;
+  list-style:none;
+  position:relative;
+  padding:19px 27px 19px 56px;
+  background:var(--icon) left 20px / 42px no-repeat;
+}
+.skill summary::-webkit-details-marker {display:none}
+.skill summary::after {content:'+';position:absolute;top:15px;right:2px;font:700 26px Pixel;color:var(--accent)}
+.skill[open] summary::after {content:'−'}
+.skill summary:hover strong {text-decoration:underline;text-underline-offset:4px}
+.skill strong {display:block;font-size:19px;color:var(--accent)}
+.skill span {display:block;font-size:15px;color:#e1dff9}
+#content .skill p {margin:-5px 0 20px 56px}
+@media(max-width:540px) {
+  .skill summary {padding:16px 18px 16px 38px;background-size:30px;background-position:left 16px}
+  .skill strong {font-size:16px}
+  .skill span {font-size:14px}
+  #content .skill p {margin:0 0 16px}
+  .panel-head #panel-title {font-size:clamp(18px,5.35vw,26px)}
+}
 .panel-nav {font-size:21px}
 :lang(vi) {--pixel:Vietnam,sans-serif}
 html[lang="vi"] body {font-size:clamp(15px,1.32vw,22px)}

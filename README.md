@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#work"><img height="34" src="./assets/work.png" alt="Projects" /></a>
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills"><img height="34" src="./assets/skills.png" alt="Skills" /></a>
   <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#credentials"><img height="34" src="./assets/credentials.png" alt="Awards and credentials" /></a>
   <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/?lang=vi"><img height="34" src="./assets/vi.png" alt="Portfolio tiếng Việt" /></a>
   <a href="https://www.linkedin.com/in/v%C3%B5-ph%C6%B0%E1%BB%9Bc-th%E1%BB%8Bnh-7b679a382"><img height="34" src="./assets/linkedin.png" alt="LinkedIn" /></a>
@@ -18,38 +18,18 @@
 
 ### Hi, I’m Thịnh <img src="./docs/cat.svg" alt="" width="34" />
 
-I study Computer Science at the **University of Information Technology (UIT)** in Ho Chi Minh City. I’m looking for an internship where I can talk to users, turn their problems into clear requirements and help a team check whether the solution works.
+I study Computer Science at the **University of Information Technology (UIT)** in Ho Chi Minh City. I’m looking for an internship where I can help a team understand what users need and check that what we deliver solves their problem.
 
-I spent **April–July 2026** as a Cloud Engineer Intern at **AWS FCAJ Bootcamp**. I used Git, Linux and Docker to work on the infrastructure behind VirFriendo.
+## ✦ Technical foundations
 
-## ✦ Selected projects
+I use **Jira** to turn user stories into sprint tasks and **Excel** to track requirements. During my **AWS FCAJ Bootcamp** internship (April–July 2026), I worked with containers on **AWS** and learned to troubleshoot releases using service logs.
 
-<details open>
-<summary><strong>Smart Resume Analyzer</strong> · Cursor Hackathon</summary>
-
-What should I change in my CV before applying? Two teammates and I built a tool that reviews a résumé, suggests improvements and matches candidates with jobs based on their skills.
-
-[Explore Smart Resume Analyzer ↗](https://github.com/vphuocthinh2006/Smart-Resume-Analyzer)
-
-</details>
-
-<details>
-<summary><strong>VirFriendo · Pally</strong> · AI companion</summary>
-
-I worked on the AWS infrastructure. I added GitHub Actions workflows so the team could build and publish container images to Amazon ECR, with GitHub Container Registry as a second option.
-
-[Read my pull request ↗](https://github.com/vphuocthinh2006/VirFriendo/pull/1)
-
-</details>
-
-<details>
-<summary><strong>PlacAR</strong> · Augmented reality</summary>
-
-Will that sofa fit in your room? PlacAR explores furniture recommendations and a life-size preview that lets shoppers check the fit before buying.
-
-[Read the project plan ↗](https://github.com/vphuocthinh2006/PlacAR)
-
-</details>
+<p align="center">
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/planning"><img src="./assets/planning.png" width="388" alt="Planning & delivery · Jira · Trello · GitHub Issues · Scrum · Backlog management · Sprint reporting" /></a>
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/analysis"><img src="./assets/analysis.png" width="388" alt="Business analysis · Excel · SQL · MySQL · User stories · Requirements · Acceptance criteria" /></a>
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/support"><img src="./assets/support.png" width="388" alt="AWS & IT support · AWS · Linux · Docker · CloudWatch · ECR · ECS Fargate · Troubleshooting" /></a>
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/code"><img src="./assets/code.png" width="388" alt="Code & data · Python · C++ · Git · GitHub Actions · NumPy · Matplotlib · scikit-learn" /></a>
+</p>
 
 ## ✦ Awards & credentials
 
