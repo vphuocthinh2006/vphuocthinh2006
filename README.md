@@ -22,13 +22,15 @@ I study Computer Science at the **University of Information Technology (UIT)** i
 
 ## ✦ Technical foundations
 
-I use **Jira** to turn user stories into sprint tasks and **Excel** to track requirements. During my **AWS FCAJ Bootcamp** internship (April–July 2026), I worked with containers on **AWS** and learned to troubleshoot releases using service logs.
+I use **Excel** to organize project work and **GitHub Issues** to track handoffs. On XInsight, I wrote five user stories with acceptance criteria, documented project decisions and verified staging checks. I used **Jira with AI/MCP assistance**. Coding agents handled most technical implementation on my assigned tasks; I defined the work and checked the outputs.
+
+I practiced cloud deployment as a **Cloud Engineering Trainee** in the First Cloud AI Journey (FCAJ) Workforce Bootcamp.
 
 <p align="center">
-  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/planning"><img src="./assets/planning.png" width="388" alt="Planning & delivery · Jira · Trello · GitHub Issues · Scrum · Backlog management · Sprint reporting" /></a>
-  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/analysis"><img src="./assets/analysis.png" width="388" alt="Business analysis · Excel · SQL · MySQL · User stories · Requirements · Acceptance criteria" /></a>
-  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/support"><img src="./assets/support.png" width="388" alt="AWS & IT support · AWS · Linux · Docker · CloudWatch · ECR · ECS Fargate · Troubleshooting" /></a>
-  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/code"><img src="./assets/code.png" width="388" alt="Code & data · Python · C++ · Git · GitHub Actions · NumPy · Matplotlib · scikit-learn" /></a>
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/planning">Planning &amp; delivery</a> ·
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/analysis">Business analysis &amp; Excel</a> ·
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/support">Cloud &amp; staging</a> ·
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/code">Programming &amp; AI-assisted work</a>
 </p>
 
 ## ✦ Awards & credentials

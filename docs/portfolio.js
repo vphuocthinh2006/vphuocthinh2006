@@ -12,8 +12,8 @@ const localized = {
     panels: {
       about: [
         ['Hi, I’m Thịnh.', 'I study Computer Science at the University of Information Technology (UIT). I’m looking for internships in IT project coordination, product ownership, business analysis and IT support.'],
-        ['How I work', 'I like asking users where they get stuck, turning their answers into requirements and checking what happens after release. On team projects I use Git, Linux, Docker and AI coding assistants.'],
-        ['AWS FCAJ Bootcamp', 'Cloud Engineer Intern · April – July 2026. I learned to deploy containers on AWS, read service logs and check that a release was working.']
+        ['How I work', 'I write requirements and acceptance criteria, document technical decisions, and check the evidence before calling work done.'],
+        ['First Cloud AI Journey (FCAJ) Workforce Bootcamp', 'Cloud Engineering Trainee · April – July 2026. I practiced deploying containers and checking service logs on AWS.']
       ],
       credentials: [
         ['ICPC · Third Prize', 'Southern Vietnam regional programming competition.'],
@@ -35,8 +35,8 @@ const localized = {
     panels: {
       about: [
         ['Chào bạn, mình là Thịnh.', 'Mình học Khoa học Máy tính tại Trường Đại học Công nghệ Thông tin (UIT). Mình đang tìm cơ hội thực tập về điều phối dự án CNTT, Product Owner, phân tích nghiệp vụ và hỗ trợ CNTT.'],
-        ['Cách mình làm việc', 'Mình thích tìm hiểu người dùng đang vướng ở đâu, làm rõ yêu cầu và kiểm tra lại trải nghiệm sau khi phát hành. Trong dự án nhóm mình sử dụng Git, Linux, Docker và trợ lý lập trình AI.'],
-        ['AWS FCAJ Bootcamp', 'Thực tập sinh Cloud Engineer · Tháng 4 – 7/2026. Mình học cách triển khai container trên AWS, đọc log dịch vụ và kiểm tra hệ thống sau khi phát hành.']
+        ['Cách mình làm việc', 'Mình viết yêu cầu và tiêu chí nghiệm thu, ghi lại các quyết định kỹ thuật và kiểm tra bằng chứng trước khi chốt một đầu việc.'],
+        ['First Cloud AI Journey (FCAJ) Workforce Bootcamp', 'Học viên Cloud Engineering · Tháng 4 – 7/2026. Mình thực hành triển khai container và kiểm tra log dịch vụ trên AWS.']
       ],
       credentials: [
         ['ICPC · Giải Ba', 'Kỳ thi lập trình ICPC khu vực phía Nam.'],
@@ -84,24 +84,69 @@ function setLanguage(code) {
 
 const skills = [
   {
-    id: 'planning', tools: ["Jira","Trello","GitHub Issues","Scrum"],
-    en: ['Planning & delivery', 'I use Jira to organize the backlog, plan sprints and flag blocked tasks. In sprint reports I compare estimates with actual delivery and note what needs to change.'],
-    vi: ['Lập kế hoạch & điều phối', 'Mình dùng Jira để sắp xếp backlog, lên kế hoạch sprint và đánh dấu việc đang bị vướng. Khi viết báo cáo sprint, mình đối chiếu ước tính với kết quả và ghi lại điểm cần điều chỉnh.']
+    "id": "planning",
+    "tools": [
+      "GitHub Issues",
+      "Scrum",
+      "Jira (AI/MCP-assisted)"
+    ],
+    "en": [
+      "Planning & delivery",
+      "On XInsight, I helped plan milestones for a five-person Scrum team and tracked handoffs in GitHub Issues and pull requests. I used Jira on the project with AI/MCP assistance."
+    ],
+    "vi": [
+      "Lập kế hoạch & điều phối",
+      "Trong XInsight, mình cùng nhóm Scrum 5 người lên các mốc công việc và theo dõi bàn giao bằng GitHub Issues và pull request. Mình dùng Jira trong dự án với AI/MCP hỗ trợ."
+    ]
   },
   {
-    id: 'analysis', tools: ["Excel","SQL","MySQL","User stories"],
-    en: ['Business analysis', 'I turn user feedback into stories and acceptance criteria. I use Excel to organize requirements and SQL to check whether the results match what users expect.'],
-    vi: ['Phân tích nghiệp vụ', 'Mình chuyển phản hồi của người dùng thành user story và tiêu chí nghiệm thu. Mình dùng Excel để quản lý yêu cầu và SQL để đối chiếu dữ liệu với kết quả mong đợi.']
+    "id": "analysis",
+    "tools": [
+      "Microsoft Excel",
+      "User stories",
+      "Acceptance criteria"
+    ],
+    "en": [
+      "Business analysis",
+      "I use Excel to organize project work. On XInsight, I wrote five user stories with acceptance criteria, including how users review AI-proposed labels and how results link back to source feedback."
+    ],
+    "vi": [
+      "Phân tích nghiệp vụ",
+      "Mình dùng Excel để sắp xếp công việc dự án. Trong XInsight, mình viết 5 user story kèm tiêu chí nghiệm thu, gồm cách người dùng duyệt nhãn AI đề xuất và cách truy về phản hồi gốc."
+    ]
   },
   {
-    id: 'support', tools: ["AWS","Linux","Docker","CloudWatch"],
-    en: ['AWS & IT support', 'I check logs and run smoke tests to narrow down issues after a release. My AWS experience includes publishing images to Amazon ECR, running containers on ECS Fargate and monitoring services in CloudWatch.'],
-    vi: ['AWS & hỗ trợ CNTT', 'Mình đọc log và chạy smoke test để khoanh vùng lỗi sau khi phát hành. Trên AWS, mình đã làm việc với Amazon ECR để lưu image, ECS Fargate để chạy container và CloudWatch để theo dõi dịch vụ.']
+    "id": "support",
+    "tools": [
+      "AWS EC2",
+      "Linux",
+      "Docker Compose"
+    ],
+    "en": [
+      "Cloud & staging",
+      "On XInsight, I worked on AWS staging and documented checks for service health, HTTPS access and a saved analysis session. I distinguished a failed health check from evidence that the app itself was down."
+    ],
+    "vi": [
+      "Cloud & môi trường kiểm thử",
+      "Trong XInsight, mình phụ trách phần môi trường kiểm thử trên AWS và ghi lại cách kiểm tra dịch vụ, truy cập HTTPS và mở lại một phiên phân tích đã lưu. Mình phân biệt lỗi ở bước kiểm tra với bằng chứng ứng dụng bị sập."
+    ]
   },
   {
-    id: 'code', tools: ["Python","C++","Git","GitHub Actions"],
-    en: ['Code & data', 'I practice algorithms in C++ and Python, use GitKraken to review changes and GitHub Actions to automate builds. My data coursework includes NumPy, Matplotlib and scikit-learn.'],
-    vi: ['Lập trình & dữ liệu', 'Mình luyện thuật toán bằng C++ và Python, xem thay đổi mã nguồn với GitKraken và dùng GitHub Actions để tự động hóa quá trình build. Mình cũng đã học cách xử lý dữ liệu với NumPy, Matplotlib và scikit-learn.']
+    "id": "code",
+    "tools": [
+      "Python",
+      "C++",
+      "Git",
+      "AI coding agents"
+    ],
+    "en": [
+      "Programming & AI-assisted work",
+      "I use C++ and Python for coursework and practice. On XInsight, I scoped tasks and reviewed outputs while coding agents connected through MCP handled most implementation on my assigned tasks."
+    ],
+    "vi": [
+      "Lập trình & làm việc với AI",
+      "Mình dùng C++ và Python cho môn học và luyện tập. Trong XInsight, mình xác định phạm vi đầu việc và kiểm tra kết quả; agent kết nối qua MCP thực hiện phần lớn việc triển khai kỹ thuật trong các task mình phụ trách."
+    ]
   }
 ];
 
