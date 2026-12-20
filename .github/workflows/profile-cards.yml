@@ -1,0 +1,48 @@
+name: Profile cards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 17 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+      - '.github/workflows/profile-cards.yml'
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'vphuocthinh2006/vphuocthinh2006' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm ci --prefix profile --ignore-scripts --no-fund --no-audit
+      - run: npm test --prefix profile
+      - run: npm run fetch --prefix profile
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: npm run render --prefix profile
+      - name: Publish changed cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- profile/cards
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public profile cards'
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main

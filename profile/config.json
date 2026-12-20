@@ -1,0 +1,51 @@
+{
+  "username": "vphuocthinh2006",
+  "activity": [
+    ["HEAD", "Looking for an internship in PM, PO, BA or IT support."],
+    ["BA", "Wrote five user stories and their acceptance criteria."],
+    ["QA", "Checked service health and saved sessions on AWS."],
+    ["FCAJ", "Trained in cloud engineering from April to July 2026."]
+  ],
+  "groups": [
+    [
+      "planning",
+      "Planning",
+      [
+        ["Jira", "jira"],
+        ["Issues", "github"],
+        ["Scrum", "scrum"],
+        ["PRs", "pr"]
+      ]
+    ],
+    [
+      "analysis",
+      "Business analysis",
+      [
+        ["Excel", "excel"],
+        ["Stories", "stories"],
+        ["Criteria", "criteria"],
+        ["Decisions", "notes"]
+      ]
+    ],
+    [
+      "support",
+      "Cloud & staging",
+      [
+        ["AWS EC2", "aws"],
+        ["Linux", "linux"],
+        ["Docker", "docker"],
+        ["Checks", "checks"]
+      ]
+    ],
+    [
+      "code",
+      "Code & AI support",
+      [
+        ["Python", "python"],
+        ["C++", "cplusplus"],
+        ["Git", "git"],
+        ["MCP", "modelcontextprotocol"]
+      ]
+    ]
+  ]
+}
