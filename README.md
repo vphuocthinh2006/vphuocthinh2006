@@ -21,7 +21,7 @@
 I study Computer Science at the **University of Information Technology (UIT)** in Ho Chi Minh City. I like finding out where people get stuck, turning that into a clear requirement and checking whether the fix works.
 
 <p align="center">
-  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#about"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg" /><img src="./profile/cards/about-light.svg" width="100%" alt="Seeking an internship in PM, PO, BA or IT support. I wrote five user stories with acceptance criteria, checked AWS staging and trained at FCAJ from April to July 2026." /></picture></a>
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#about"><picture><source media="(max-width: 740px) and (prefers-color-scheme: dark)" srcset="./profile/cards/about-mobile-dark.svg" /><source media="(max-width: 740px)" srcset="./profile/cards/about-mobile-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg" /><img src="./profile/cards/about-light.svg" width="100%" alt="Seeking an internship in PM, PO, BA or IT support. I wrote five user stories with acceptance criteria, checked AWS staging and trained at FCAJ from April to July 2026." /></picture></a>
 </p>
 
 ## ✦ Technical foundations
@@ -63,7 +63,7 @@ I practiced deploying containers and reading **AWS** service logs as a **Cloud E
 </p>
 
 <p align="center">
-  <a href="https://github.com/vphuocthinh2006?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg" /><img src="./profile/cards/streak-light.svg" width="100%" alt="Past year of GitHub contributions, with the longest streak highlighted in gold" /></picture></a>
+  <a href="https://github.com/vphuocthinh2006?tab=overview"><picture><source media="(max-width: 740px) and (prefers-color-scheme: dark)" srcset="./profile/cards/streak-mobile-dark.svg" /><source media="(max-width: 740px)" srcset="./profile/cards/streak-mobile-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg" /><img src="./profile/cards/streak-light.svg" width="100%" alt="Past year of GitHub contributions, with the longest streak highlighted in gold" /></picture></a>
 </p>
 
 <p align="center"><sub>Updated daily. PRs count contributions over the past year. Each language square represents about 1% of code by size across my public repositories, excluding forks.</sub></p>
@@ -89,5 +89,5 @@ I practiced deploying containers and reading **AWS** service logs as a **Cloud E
 <p align="center"><a href="https://vphuocthinh2006.github.io/vphuocthinh2006/">Visit my rooftop in Saigon ↗</a> · Try clicking the cat.</p>
 
 <p align="center">
-  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg" /><img src="./profile/cards/footer-light.svg" width="100%" alt="git push origin main · Everything up-to-date" /></picture></a>
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/"><picture><source media="(max-width: 740px) and (prefers-color-scheme: dark)" srcset="./profile/cards/footer-mobile-dark.svg" /><source media="(max-width: 740px)" srcset="./profile/cards/footer-mobile-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg" /><img src="./profile/cards/footer-light.svg" width="100%" alt="git push origin main · Everything up-to-date" /></picture></a>
 </p>
