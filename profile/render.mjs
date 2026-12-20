@@ -145,4 +145,26 @@ ${body}
   await card('footer',1280,110,'git push origin main',t(34,65,'$ git push origin main',28)+
     repeat(19,i=>animate(62*i,square(452+i*21,46,17,inks[Math.floor(i/5)])))+
     animate(1320,t(1246,65,'Everything up-to-date',27,inks[2],'end'),'glow'))
+
+  // Narrow screens get the same content with larger text and stacked totals.
+  const mobileIntro = config.activity.map(([label,line],i)=>{
+    const y=113+i*101, x=i===1||i===2 ? 60 : 38
+    const words = line.split(' ')
+    let split = 1
+    while (split < words.length && words.slice(0,split+1).join(' ').length <= 28) split++
+    return animate(170+i*285,square(x-8,y-18,16,inks[i])+t(86,y,label,24,inks[i])+
+      t(165,y,words.slice(0,split).join(' '),26)+t(165,y+35,words.slice(split).join(' '),26),'glow')
+  }).join('')
+  await card('about-mobile',630,490,'About me',heading('About me',inks[0])+
+    t(598,54,'git log --graph',23,muted,'end')+path('M38 103v303m0-303 22 100v101l-22 102',muted)+mobileIntro)
+  await card('streak-mobile',630,382,'Past year and contribution streaks',
+    heading(total.toLocaleString('en-US')+' contributions',inks[3])+
+    t(34,96,days[0][0]+' / '+days.at(-1)[0],24,muted)+
+    `<g transform="translate(11 33) scale(.65 .7)">${cells}</g>`+
+    t(34,253,'Current streak',24,muted)+t(330,253,'Longest streak',24,muted)+
+    t(34,309,current+(current===1?' day':' days'),44,inks[2])+t(330,309,best+(best===1?' day':' days'),44,inks[0])+
+    square(333,333,15,inks[0])+t(361,348,bestRange,23,muted))
+  await card('footer-mobile',630,136,'git push origin main',t(32,54,'$ git push origin main',29)+
+    repeat(14,i=>animate(85*i,square(32+i*18,88,14,inks[Math.floor(i/4)])))+
+    animate(1320,t(598,105,'Everything up-to-date',24,inks[2],'end'),'glow'))
 }
