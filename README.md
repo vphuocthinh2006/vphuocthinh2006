@@ -18,19 +18,26 @@
 
 ### Hi, I’m Thịnh <img src="./docs/cat.svg" alt="" width="34" />
 
-I study Computer Science at the **University of Information Technology (UIT)** in Ho Chi Minh City. I’m looking for an internship where I can help a team understand what users need and check that what we deliver solves their problem.
+I study Computer Science at the **University of Information Technology (UIT)** in Ho Chi Minh City. I like finding out where people get stuck, turning that into a clear requirement and checking whether the fix works.
+
+<p align="center">
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#about"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg" /><img src="./profile/cards/about-light.svg" width="100%" alt="Seeking an internship in PM, PO, BA or IT support. I wrote five user stories with acceptance criteria, checked AWS staging and trained at FCAJ from April to July 2026." /></picture></a>
+</p>
 
 ## ✦ Technical foundations
 
-I use **Excel** to organize project work and **GitHub Issues** to track handoffs. On XInsight, I wrote five user stories with acceptance criteria, documented project decisions and verified staging checks. I used **Jira with AI/MCP assistance**. Coding agents handled most technical implementation on my assigned tasks; I defined the work and checked the outputs.
+I organize work in **Excel**, track handoffs in **GitHub Issues** and use **Jira** with AI/MCP assistance. On XInsight, I defined tasks, documented decisions and verified the results. Coding agents handled most of the implementation for my tasks.
 
-I practiced cloud deployment as a **Cloud Engineering Trainee** in the First Cloud AI Journey (FCAJ) Workforce Bootcamp.
+I practiced deploying containers and reading **AWS** service logs as a **Cloud Engineering Trainee** in the First Cloud AI Journey (FCAJ) Workforce Bootcamp.
 
 <p align="center">
-  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/planning">Planning &amp; delivery</a> ·
-  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/analysis">Business analysis &amp; Excel</a> ·
-  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/support">Cloud &amp; staging</a> ·
-  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/code">Programming &amp; AI-assisted work</a>
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/planning"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/planning-dark.svg" /><img src="./profile/cards/planning-light.svg" width="404" alt="Planning · Jira (AI/MCP-assisted) · Issues · Scrum · PRs" /></picture></a>
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/analysis-dark.svg" /><img src="./profile/cards/analysis-light.svg" width="404" alt="Business analysis · Excel · Stories · Criteria · Decisions" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/support"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/support-dark.svg" /><img src="./profile/cards/support-light.svg" width="404" alt="Cloud &amp; staging · AWS EC2 · Linux · Docker · Checks" /></picture></a>
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/#skills/code"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/code-dark.svg" /><img src="./profile/cards/code-light.svg" width="404" alt="Code &amp; AI support · Python · C++ · Git · MCP" /></picture></a>
 </p>
 
 ## ✦ Awards & credentials
@@ -48,7 +55,20 @@ I practiced cloud deployment as a **Cloud Engineering Trainee** in the First Clo
   <a href="https://github.com/vphuocthinh2006?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="76" alt="YOLO" /></a>
 </p>
 
-## ✦ Contribution bonsai
+## ✦ GitHub activity
+
+<p align="center">
+  <a href="https://github.com/vphuocthinh2006?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg" /><img src="./profile/cards/stats-light.svg" width="404" alt="Commit, pull request and issue contributions over the past year, plus stars, public source repositories and followers" /></picture></a>
+  <a href="https://github.com/vphuocthinh2006?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg" /><img src="./profile/cards/languages-light.svg" width="404" alt="Language breakdown by bytes in public repositories I own, excluding forks" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/vphuocthinh2006?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg" /><img src="./profile/cards/streak-light.svg" width="100%" alt="Past year of GitHub contributions, with the longest streak highlighted in gold" /></picture></a>
+</p>
+
+<p align="center"><sub>Updated daily. PRs count contributions over the past year. Each language square represents about 1% of code by size across my public repositories, excluding forks.</sub></p>
+
+### Contribution bonsai
 
 <p align="center">
   <picture>
@@ -60,13 +80,6 @@ I practiced cloud deployment as a **Cloud Engineering Trainee** in the First Clo
 <p align="center">My <a href="https://github.com/egorthinks/git-bonsai">bonsai</a> grows with my GitHub activity and refreshes weekly.</p>
 
 <details>
-<summary>Contribution streak</summary>
-
-![GitHub contribution streak for vphuocthinh2006](https://streak-stats.demolab.com/?user=vphuocthinh2006&hide_border=true)
-
-</details>
-
-<details>
 <summary>A thought I keep coming back to</summary>
 
 > If you stopped seeing the world in terms of what you like and what you dislike, and saw things for what they truly are in themselves, you would find a great deal more peace in your life.
@@ -74,3 +87,7 @@ I practiced cloud deployment as a **Cloud Engineering Trainee** in the First Clo
 </details>
 
 <p align="center"><a href="https://vphuocthinh2006.github.io/vphuocthinh2006/">Visit my rooftop in Saigon ↗</a> · Try clicking the cat.</p>
+
+<p align="center">
+  <a href="https://vphuocthinh2006.github.io/vphuocthinh2006/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg" /><img src="./profile/cards/footer-light.svg" width="100%" alt="git push origin main · Everything up-to-date" /></picture></a>
+</p>
