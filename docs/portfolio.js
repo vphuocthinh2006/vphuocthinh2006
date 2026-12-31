@@ -17,6 +17,7 @@ const localized = {
       ],
       credentials: [
         ['ICPC · Third Prize', 'Southern Vietnam regional programming competition.'],
+        ['AWS Certified AI Business Strategist', 'AIB · Evaluating AI investments and managing the risks of adoption.', 'About the certification', aws + '/certified-ai-business-strategist/'],
         ['AWS Certified AI Practitioner', 'AIF · Foundational certification in AI and machine learning.', 'About the certification', aws + '/certified-ai-practitioner/'],
         ['AWS Certified Cloud Practitioner', 'CLF · Foundational certification in cloud concepts and AWS services.', 'About the certification', aws + '/certified-cloud-practitioner/'],
         ['English', 'IELTS 6.5'],
@@ -40,6 +41,7 @@ const localized = {
       ],
       credentials: [
         ['ICPC · Giải Ba', 'Kỳ thi lập trình ICPC khu vực phía Nam.'],
+        ['AWS Certified AI Business Strategist', 'AIB · Đánh giá cơ hội đầu tư vào AI và quản lý rủi ro khi triển khai.', 'Thông tin chứng chỉ', aws + '/certified-ai-business-strategist/'],
         ['AWS Certified AI Practitioner', 'AIF · Kiến thức nền tảng về trí tuệ nhân tạo và học máy.', 'Thông tin chứng chỉ', aws + '/certified-ai-practitioner/'],
         ['AWS Certified Cloud Practitioner', 'CLF · Kiến thức nền tảng về điện toán đám mây và dịch vụ AWS.', 'Thông tin chứng chỉ', aws + '/certified-cloud-practitioner/'],
         ['Tiếng Anh', 'IELTS 6.5'],

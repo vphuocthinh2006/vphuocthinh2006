@@ -44,6 +44,7 @@ I practiced deploying containers and reading **AWS** service logs as a **Cloud E
 
 🏆 **ICPC Southern Vietnam Regional · Third Prize**
 
+[![AWS Certified AI Business Strategist (AIB)](https://img.shields.io/badge/AIB-AI_Business_Strategist-57408B?style=flat-square&labelColor=211A4B)](https://aws.amazon.com/certification/certified-ai-business-strategist/)
 [![AWS Certified AI Practitioner (AIF)](https://img.shields.io/badge/AIF-AI_Practitioner-57408B?style=flat-square&labelColor=211A4B)](https://aws.amazon.com/certification/certified-ai-practitioner/)
 [![AWS Certified Cloud Practitioner (CLF)](https://img.shields.io/badge/CLF-Cloud_Practitioner-57408B?style=flat-square&labelColor=211A4B)](https://aws.amazon.com/certification/certified-cloud-practitioner/)
 ![IELTS 6.5](https://img.shields.io/badge/IELTS-6.5-804167?style=flat-square&labelColor=211A4B)
